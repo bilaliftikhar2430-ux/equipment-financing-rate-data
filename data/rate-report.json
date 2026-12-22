@@ -1,48 +1,48 @@
 {
   "$schema": "https://www.equipmentcapitalindex.com/press",
-  "generated_at": "2026-12-19T11:46:17.653Z",
-  "data_as_of": "2026-10-28T15:50:37.766222+00:00",
+  "generated_at": "2026-12-22T13:46:43.063Z",
+  "data_as_of": "2026-12-22T04:22:02.921567+00:00",
   "source": "https://www.equipmentcapitalindex.com",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "methodology": "https://www.equipmentcapitalindex.com/methodology",
-  "total_machines_tracked": 849,
-  "site_avg_apr_percent": 8.27,
-  "site_avg_estimated_monthly_payment_usd": 3647,
+  "total_machines_tracked": 899,
+  "site_avg_apr_percent": 8.4,
+  "site_avg_estimated_monthly_payment_usd": 3775,
   "categories": [
     {
       "category": "heavy-construction",
       "label": "Heavy Construction",
-      "machines_tracked": 408,
-      "avg_apr_percent": 8.37,
-      "avg_estimated_monthly_payment_usd": 4338
+      "machines_tracked": 430,
+      "avg_apr_percent": 8.5,
+      "avg_estimated_monthly_payment_usd": 4493
     },
     {
       "category": "agriculture",
       "label": "Agriculture",
-      "machines_tracked": 200,
-      "avg_apr_percent": 7.87,
-      "avg_estimated_monthly_payment_usd": 4910
+      "machines_tracked": 214,
+      "avg_apr_percent": 8,
+      "avg_estimated_monthly_payment_usd": 5009
     },
     {
       "category": "power-equipment",
       "label": "Power Equipment",
-      "machines_tracked": 92,
-      "avg_apr_percent": 8.62,
-      "avg_estimated_monthly_payment_usd": 780
+      "machines_tracked": 97,
+      "avg_apr_percent": 8.75,
+      "avg_estimated_monthly_payment_usd": 758
     },
     {
       "category": "trucking-fleet",
       "label": "Trucking Fleet",
-      "machines_tracked": 86,
-      "avg_apr_percent": 8.12,
-      "avg_estimated_monthly_payment_usd": 2611
+      "machines_tracked": 93,
+      "avg_apr_percent": 8.25,
+      "avg_estimated_monthly_payment_usd": 2856
     },
     {
       "category": "material-handling",
       "label": "Material Handling",
-      "machines_tracked": 63,
-      "avg_apr_percent": 8.62,
-      "avg_estimated_monthly_payment_usd": 765
+      "machines_tracked": 65,
+      "avg_apr_percent": 8.75,
+      "avg_estimated_monthly_payment_usd": 779
     }
   ]
 }
